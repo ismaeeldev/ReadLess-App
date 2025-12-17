@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "89861914286",
+    "project_id": "readless-4d146",
+    "storage_bucket": "readless-4d146.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:89861914286:android:5391f4f5de046d975eb73f",
+        "android_client_info": {
+          "package_name": "com.example.readless"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "89861914286-mr45h6ggnbrggvtn8to4c4mis8us33is.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.readless",
+            "certificate_hash": "b6fe400fe8813653faa38487027d6ebe4708577b"
+          }
+        },
+        {
+          "client_id": "89861914286-udfpnrao7bsop1g8rafeo8sv1a9jlp3d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7H3QFAeXGMRxSHAhBDMYeClol1JTI3Yo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "89861914286-udfpnrao7bsop1g8rafeo8sv1a9jlp3d.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

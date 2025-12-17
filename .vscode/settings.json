@@ -1,0 +1,10 @@
+{
+  "files.autoSave": "afterDelay",
+  "editor.formatOnSave": true,
+  "[dart]": {
+    "editor.formatOnSave": true,
+    "editor.formatOnType": true
+  },
+  "dart.hotReloadOnSave": "always",
+  "C_Cpp.errorSquiggles": "enabled"
+}
