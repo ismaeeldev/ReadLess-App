@@ -100,7 +100,7 @@ class ProfileScreen extends StatelessWidget {
           CircleAvatar(
             radius: 50,
             backgroundColor: Colors.grey.shade300,
-            backgroundImage: AssetImage('assets/images/ismaeelProfile.png'),
+            backgroundImage: AssetImage('assets/images/profileAvt.jpg'),
             onBackgroundImageError: (exception, stackTrace) {
               debugPrint('Image failed to load: $exception');
             },

@@ -47,8 +47,8 @@ class UserModel {
   // Mock data for testing
   static UserModel mock() {
     return UserModel(
-      name: 'MR Ismaeel',
-      email: 'ismaeel@example.com',
+      name: 'Your Name',
+      email: 'example@gmail.com',
       avatarUrl: 'assets/images/avatar.svg',
       currentPlan: SubscriptionPlan(
         name: 'Free',

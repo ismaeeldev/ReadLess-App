@@ -202,7 +202,7 @@ class _AnimatedLogoScreenState extends State<AnimatedLogoScreen> {
               ),
               const SizedBox(width: 8),
               Text(
-                'by Muhammad Ismaeel',
+                'ReadLess AI',
                 style: TextStyle(
                   fontSize: 12,
                   color: Colors.grey.shade500,
